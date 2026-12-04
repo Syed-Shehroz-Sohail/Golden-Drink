@@ -1,70 +1,35 @@
-# Getting Started with Create React App
+# Golden Drink
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Golden Drink is a single-page product website for a fruit-flavored beverage made with turmeric-derived curcumin. It introduces the drink, presents its product highlights, profiles the CEO, and lists the business address, phone number, and email alongside an embedded map of its Lahore location.
 
-## Available Scripts
+The landing page is written in HTML, with Bootstrap for the responsive layout and AOS for scroll animations. Vite runs the development server and builds the site. The project installs React and React DOM 19.3.1, but the landing page currently has no React mount element. Edit `index.html` to change what visitors see.
 
-In the project directory, you can run:
+## Run locally
 
-### `npm start`
+Use Node.js 24 LTS. From the project directory, install the locked dependencies and start the development server.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm ci
+npm start
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Open [http://localhost:3000](http://localhost:3000).
 
-### `npm test`
+## Where to make changes
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| To change | Edit |
+| --- | --- |
+| Product copy, navigation, CEO profile, or contact details | [index.html](index.html) |
+| Layout, typography, and colors | [public/assets/css/style.css](public/assets/css/style.css) |
+| Mobile navigation, scroll behavior, or animation setup | [public/assets/js/main.js](public/assets/js/main.js) |
+| Product and brand images | [public/assets/img/](public/assets/img/) |
+| React starter component and its smoke test | [src/App.jsx](src/App.jsx) and [src/App.test.js](src/App.test.js) |
 
-### `npm run build`
+## Build and test
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm run build
+npm test
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Publish the generated `build/` directory to a static host. Google Fonts and the embedded map load from external services. The existing automated test checks the React starter component. To verify landing-page changes, open the site and check the navigation, layout, and contact section at desktop and mobile widths.
